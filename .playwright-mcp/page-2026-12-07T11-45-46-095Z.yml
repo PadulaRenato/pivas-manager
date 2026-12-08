@@ -1,0 +1,29 @@
+- generic [ref=e5]:
+  - generic [ref=e6]:
+    - generic [ref=e7]: P
+    - generic [ref=e8]:
+      - generic [ref=e9]:
+        - generic [ref=e10]: Pivas
+        - generic [ref=e11]: Manager
+      - paragraph [ref=e12]: Precifique com confiança. Lucre com clareza.
+  - generic [ref=e13]:
+    - heading "Entrar" [level=1] [ref=e14]
+    - paragraph [ref=e15]: Use seu e-mail e senha para acessar o sistema.
+  - generic [ref=e16]:
+    - generic [ref=e17]:
+      - generic [ref=e18]: E-mail *
+      - textbox "voce@exemplo.com" [ref=e19]
+    - generic [ref=e20]:
+      - generic [ref=e21]: Senha *
+      - generic [ref=e22]:
+        - textbox "••••••••" [ref=e23]
+        - button "Mostrar senha" [ref=e24] [cursor=pointer]
+    - button "Entrar" [ref=e28] [cursor=pointer]
+  - paragraph [ref=e31]:
+    - text: Ainda não tem conta?
+    - button "Criar acesso agora" [ref=e32] [cursor=pointer]
+  - generic [ref=e33]:
+    - paragraph [ref=e34]: Acesso Rápido da Equipe
+    - generic [ref=e35]:
+      - button "Entrar como Admin" [ref=e36] [cursor=pointer]
+      - button "Entrar como Usuário" [ref=e41] [cursor=pointer]

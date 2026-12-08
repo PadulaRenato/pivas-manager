@@ -1,0 +1,83 @@
+[     420ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=eae36d2a:14336
+[     456ms] [WARNING] <meta name="apple-mobile-web-app-capable" content="yes"> is deprecated. Please include <meta name="mobile-web-app-capable" content="yes"> @ http://localhost:5173/:1
+[     588ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ http://localhost:5173/:1
+[   16252ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/fornecedores?select=*&order=nome.asc:1
+[   16252ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/custos_fixos?select=*&id=eq.default:1
+[   16252ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/ingredientes?select=*&order=updated_at.desc:1
+[   16252ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/embalagens?select=*&order=updated_at.desc:1
+[   16252ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/receitas?select=*&order=updated_at.desc:1
+[   17276ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/receitas?select=*&order=updated_at.desc:1
+[   17276ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/ingredientes?select=*&order=updated_at.desc:1
+[   17277ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/custos_fixos?select=*&id=eq.default:1
+[   17277ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/fornecedores?select=*&order=nome.asc:1
+[   17277ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/embalagens?select=*&order=updated_at.desc:1
+[   19295ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/embalagens?select=*&order=updated_at.desc:1
+[   19295ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/custos_fixos?select=*&id=eq.default:1
+[   19295ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/receitas?select=*&order=updated_at.desc:1
+[   19296ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/fornecedores?select=*&order=nome.asc:1
+[   19296ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/ingredientes?select=*&order=updated_at.desc:1
+[   20047ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/clientes?select=*&order=nome.asc:1
+[   20048ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/produtos?select=*&order=nome.asc:1
+[   20048ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/clientes?select=*&order=nome.asc:1
+[   20048ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/produtos?select=*&order=nome.asc:1
+[   21079ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/clientes?select=*&order=nome.asc:1
+[   21079ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/produtos?select=*&order=nome.asc:1
+[   21079ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/produtos?select=*&order=nome.asc:1
+[   21080ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/clientes?select=*&order=nome.asc:1
+[   23100ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/clientes?select=*&order=nome.asc:1
+[   23100ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/clientes?select=*&order=nome.asc:1
+[   23100ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/produtos?select=*&order=nome.asc:1
+[   23100ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/produtos?select=*&order=nome.asc:1
+[   23317ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/ingredientes?select=*&order=updated_at.desc:1
+[   23318ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/fornecedores?select=*&order=nome.asc:1
+[   23318ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/embalagens?select=*&order=updated_at.desc:1
+[   23318ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/custos_fixos?select=*&id=eq.default:1
+[   23318ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/receitas?select=*&order=updated_at.desc:1
+[   27130ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/clientes?select=*&order=nome.asc:1
+[   27130ms] [WARNING] Tabela clientes ainda não criada ou erro: TypeError: Failed to fetch @ http://localhost:5173/src/services/dbService.ts:21
+[   27130ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/clientes?select=*&order=nome.asc:1
+[   27130ms] [WARNING] Tabela clientes ainda não criada ou erro: TypeError: Failed to fetch @ http://localhost:5173/src/services/dbService.ts:21
+[   27130ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/produtos?select=*&order=nome.asc:1
+[   27130ms] [WARNING] Tabela produtos ainda não criada ou erro: TypeError: Failed to fetch @ http://localhost:5173/src/services/dbService.ts:174
+[   27130ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/produtos?select=*&order=nome.asc:1
+[   27131ms] [WARNING] Tabela produtos ainda não criada ou erro: TypeError: Failed to fetch @ http://localhost:5173/src/services/dbService.ts:174
+[ 1294130ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/clientes?select=*&order=nome.asc:1
+[ 1294130ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/produtos?select=*&order=nome.asc:1
+[ 1295160ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/clientes?select=*&order=nome.asc:1
+[ 1295160ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/produtos?select=*&order=nome.asc:1
+[ 1297184ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/clientes?select=*&order=nome.asc:1
+[ 1297184ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/produtos?select=*&order=nome.asc:1
+[ 1301201ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/clientes?select=*&order=nome.asc:1
+[ 1301201ms] [WARNING] Tabela clientes ainda não criada ou erro: TypeError: Failed to fetch @ http://localhost:5173/src/services/dbService.ts:21
+[ 1301201ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/produtos?select=*&order=nome.asc:1
+[ 1301201ms] [WARNING] Tabela produtos ainda não criada ou erro: TypeError: Failed to fetch @ http://localhost:5173/src/services/dbService.ts:174
+[12650888ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/clientes?select=*&order=nome.asc:1
+[12650888ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/produtos?select=*&order=nome.asc:1
+[12651917ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/clientes?select=*&order=nome.asc:1
+[12651917ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/produtos?select=*&order=nome.asc:1
+[12653934ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/produtos?select=*&order=nome.asc:1
+[12653934ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/clientes?select=*&order=nome.asc:1
+[12657956ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/produtos?select=*&order=nome.asc:1
+[12657956ms] [WARNING] Tabela produtos ainda não criada ou erro: TypeError: Failed to fetch @ http://localhost:5173/src/services/dbService.ts:174
+[12657956ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/clientes?select=*&order=nome.asc:1
+[12657957ms] [WARNING] Tabela clientes ainda não criada ou erro: TypeError: Failed to fetch @ http://localhost:5173/src/services/dbService.ts:21
+[14146728ms] [WARNING] GoTrueClient@sb-rsrgtdqqcswaapevrjdf-auth-token:1 (2.115.0) 2026-12-07T15:41:32.277Z Multiple GoTrueClient instances detected in the same browser context. It is not an error, but this should be avoided as it may produce undefined behavior when used concurrently under the same storage key. @ http://localhost:5173/node_modules/.vite/deps/@supabase_supabase-js.js?v=eae36d2a:15341
+[14146937ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:5173/src/index.css?t=1796658092169:1
+[14146937ms] [ERROR] [vite] Failed to reload /src/index.css. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:5173/@vite/client:936
+[14146942ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:5173/src/index.css?t=1796658092172:1
+[14146942ms] [ERROR] [vite] Failed to reload /src/index.css. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:5173/@vite/client:936
+[14146942ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:5173/@vite/client:1003
+[14148787ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=eae36d2a:14336
+[14148810ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:5173/@vite/client:1003
+[14148953ms] [WARNING] <meta name="apple-mobile-web-app-capable" content="yes"> is deprecated. Please include <meta name="mobile-web-app-capable" content="yes"> @ http://localhost:5173/:1
+[14149583ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=eae36d2a:14336
+[14149609ms] [WARNING] <meta name="apple-mobile-web-app-capable" content="yes"> is deprecated. Please include <meta name="mobile-web-app-capable" content="yes"> @ http://localhost:5173/:1
+[14150268ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://rtbvlvjzidisklgpveji.supabase.co/rest/v1/embalagens?select=*&order=updated_at.desc:1
+[14150268ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://rtbvlvjzidisklgpveji.supabase.co/rest/v1/ingredientes?select=*&order=updated_at.desc:1
+[14150277ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://rtbvlvjzidisklgpveji.supabase.co/rest/v1/custos_fixos?select=*&id=eq.default:1
+[14150331ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://rtbvlvjzidisklgpveji.supabase.co/rest/v1/fornecedores?select=*&order=nome.asc:1
+[14150354ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://rtbvlvjzidisklgpveji.supabase.co/rest/v1/receitas?select=*&order=updated_at.desc:1
+[16020974ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:5173/src/pages/ClientesPage.tsx?t=1796659966484:1
+[16020974ms] [ERROR] [vite] Failed to reload /src/pages/ClientesPage.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:5173/@vite/client:936
+[16024936ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:5173/src/pages/ClientesPage.tsx?t=1796659966484:1
+[16024936ms] [ERROR] [vite] Failed to reload /src/App.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:5173/@vite/client:936

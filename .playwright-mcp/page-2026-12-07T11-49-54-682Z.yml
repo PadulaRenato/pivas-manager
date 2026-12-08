@@ -1,0 +1,78 @@
+- generic [ref=e46]:
+  - generic [ref=e173]:
+    - banner [ref=e174]:
+      - generic [ref=e175]:
+        - button "Abrir menu" [ref=e437] [cursor=pointer]
+        - generic [ref=e439]:
+          - generic [ref=e440]: P
+          - generic [ref=e441]: Pivas
+      - generic [ref=e181]:
+        - button "Novo" [ref=e183] [cursor=pointer]
+        - button "Notificações" [ref=e189] [cursor=pointer]:
+          - generic [ref=e193]: "1"
+        - button "ju" [ref=e194] [cursor=pointer]
+    - main [ref=e195]:
+      - generic [ref=e306]:
+        - generic [ref=e307]:
+          - generic [ref=e308]:
+            - heading "Encomendas" [level=1] [ref=e309]
+            - paragraph [ref=e310]: Acompanhe cada pedido da entrada até a entrega.
+          - generic [ref=e311]:
+            - searchbox [ref=e316]
+            - button "Nova encomenda" [ref=e317] [cursor=pointer]
+        - generic [ref=e319]:
+          - generic [ref=e320]:
+            - generic [ref=e321]:
+              - generic [ref=e322]:
+                - heading "Pedidos" [level=2] [ref=e323]
+                - generic [ref=e324]: "1"
+              - button "Opções de Pedidos" [ref=e325] [cursor=pointer]
+            - article [ref=e619]:
+              - generic [ref=e628]:
+                - heading "Pedido de teste" [level=3] [ref=e629]
+                - list [ref=e630]:
+                  - listitem [ref=e631]: 2x Caixa teste
+              - generic [ref=e632]:
+                - generic "Teste descartável" [ref=e633]
+                - generic [ref=e636]: Frete R$ 15,00
+              - generic [ref=e642]:
+                - generic [ref=e643]: R$ 215,00
+                - generic [ref=e645]:
+                  - button "Avançar etapa" [ref=e646] [cursor=pointer]
+                  - button "Excluir encomenda" [ref=e649] [cursor=pointer]
+            - button "Adicionar encomenda" [ref=e332] [cursor=pointer]
+          - generic [ref=e334]:
+            - generic [ref=e335]:
+              - generic [ref=e336]:
+                - heading "Em produção" [level=2] [ref=e337]
+                - generic [ref=e338]: "0"
+              - button "Opções de Em produção" [ref=e339] [cursor=pointer]
+            - generic [ref=e344]: Arraste uma encomenda para cá
+            - button "Adicionar encomenda" [ref=e346] [cursor=pointer]
+          - generic [ref=e348]:
+            - generic [ref=e349]:
+              - generic [ref=e350]:
+                - heading "Concluídos" [level=2] [ref=e351]
+                - generic [ref=e352]: "0"
+              - button "Opções de Concluídos" [ref=e353] [cursor=pointer]
+            - generic [ref=e358]: Arraste uma encomenda para cá
+            - button "Adicionar encomenda" [ref=e360] [cursor=pointer]
+          - generic [ref=e362]:
+            - generic [ref=e363]:
+              - generic [ref=e364]:
+                - heading "Entregues" [level=2] [ref=e365]
+                - generic [ref=e366]: "0"
+              - button "Opções de Entregues" [ref=e367] [cursor=pointer]
+            - generic [ref=e372]: Arraste uma encomenda para cá
+            - button "Adicionar encomenda" [ref=e374] [cursor=pointer]
+  - navigation [ref=e505]:
+    - generic [ref=e506]:
+      - button "Início" [ref=e507] [cursor=pointer]
+      - button "Custos" [ref=e513] [cursor=pointer]
+      - button "Insumos" [ref=e519] [cursor=pointer]
+      - button "Embalagens" [ref=e531] [cursor=pointer]
+      - button "Receitas" [ref=e537] [cursor=pointer]
+      - button "Base" [ref=e543] [cursor=pointer]
+      - button "Clientes" [ref=e548] [cursor=pointer]
+      - button "Vendas" [ref=e556] [cursor=pointer]
+      - button "Encomendas" [ref=e562] [cursor=pointer]

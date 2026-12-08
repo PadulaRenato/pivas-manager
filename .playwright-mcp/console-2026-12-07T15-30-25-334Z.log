@@ -1,0 +1,23 @@
+[     194ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=eae36d2a:14336
+[     350ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ http://localhost:5173/:1
+[    2326ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/custos_fixos?select=*&id=eq.default:1
+[    2326ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/fornecedores?select=*&order=nome.asc:1
+[    2326ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/ingredientes?select=*&order=updated_at.desc:1
+[    2326ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/embalagens?select=*&order=updated_at.desc:1
+[    2326ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/receitas?select=*&order=updated_at.desc:1
+[    3343ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/ingredientes?select=*&order=updated_at.desc:1
+[    3343ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/receitas?select=*&order=updated_at.desc:1
+[    3343ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/fornecedores?select=*&order=nome.asc:1
+[    3343ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/custos_fixos?select=*&id=eq.default:1
+[    3344ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/embalagens?select=*&order=updated_at.desc:1
+[    5361ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/ingredientes?select=*&order=updated_at.desc:1
+[    5361ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/receitas?select=*&order=updated_at.desc:1
+[    5361ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/fornecedores?select=*&order=nome.asc:1
+[    5361ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/custos_fixos?select=*&id=eq.default:1
+[    5361ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/embalagens?select=*&order=updated_at.desc:1
+[    9379ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/ingredientes?select=*&order=updated_at.desc:1
+[    9379ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/receitas?select=*&order=updated_at.desc:1
+[    9379ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/fornecedores?select=*&order=nome.asc:1
+[    9379ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/custos_fixos?select=*&id=eq.default:1
+[    9380ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/embalagens?select=*&order=updated_at.desc:1
+[   18486ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://rsrgtdqqcswaapevrjdf.supabase.co/rest/v1/custos_fixos:1

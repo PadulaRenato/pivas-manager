@@ -1,0 +1,178 @@
+- generic [ref=f1e3]:
+  - complementary [ref=f1e4]:
+    - generic [ref=f1e5]:
+      - button "P PivasManager" [ref=f1e6] [cursor=pointer]:
+        - generic [ref=f1e7]: P
+        - generic [ref=f1e8]: PivasManager
+      - button "Recolher menu" [ref=f1e9] [cursor=pointer]
+    - navigation [ref=f1e12]:
+      - list [ref=f1e13]:
+        - listitem [ref=f1e14]:
+          - button "Dashboard" [ref=f1e15] [cursor=pointer]
+      - generic [ref=f1e20]:
+        - generic [ref=f1e21]: Cadastros
+        - list [ref=f1e29]:
+          - listitem [ref=f1e30]:
+            - button "Custos Fixos" [active] [ref=f1e263] [cursor=pointer]
+          - listitem [ref=f1e38]:
+            - button "Ingredientes" [ref=f1e39] [cursor=pointer]
+          - listitem [ref=f1e51]:
+            - button "Embalagens" [ref=f1e52] [cursor=pointer]
+          - listitem [ref=f1e58]:
+            - button "Fornecedores" [ref=f1e59] [cursor=pointer]
+      - generic [ref=f1e67]:
+        - generic [ref=f1e68]: Financeiro
+        - list [ref=f1e73]:
+          - listitem [ref=f1e74]:
+            - button "Clientes" [ref=f1e75] [cursor=pointer]
+          - listitem [ref=f1e83]:
+            - button "Vendas" [ref=f1e84] [cursor=pointer]
+          - listitem [ref=f1e90]:
+            - button "Encomendas" [ref=f1e91] [cursor=pointer]
+      - generic [ref=f1e97]:
+        - generic [ref=f1e98]: Receitas
+        - list [ref=f1e105]:
+          - listitem [ref=f1e106]:
+            - button "Receitas" [ref=f1e107] [cursor=pointer]
+          - listitem [ref=f1e113]:
+            - button "Receitas Base" [ref=f1e114] [cursor=pointer]
+    - generic [ref=f1e120]:
+      - generic [ref=f1e121]:
+        - generic [ref=f1e122]: ju
+        - generic [ref=f1e123]:
+          - paragraph [ref=f1e124]: juliana_piva
+          - paragraph [ref=f1e125]: juliana_piva@yahoo.com.br
+      - button "Sair da conta" [ref=f1e126] [cursor=pointer]
+  - generic [ref=f1e130]:
+    - banner [ref=f1e131]:
+      - textbox "Pesquisar... (Ctrl+K)" [ref=f1e137]
+      - generic [ref=f1e138]:
+        - button "Novo" [ref=f1e140] [cursor=pointer]
+        - button "Notificações" [ref=f1e146] [cursor=pointer]
+        - button "ju" [ref=f1e151] [cursor=pointer]
+    - main [ref=f1e152]:
+      - generic [ref=f1e264]:
+        - generic [ref=f1e265]:
+          - heading "Custos Fixos" [level=1] [ref=f1e266]
+          - paragraph [ref=f1e267]: Cadastre os custos mensais do seu ateliê e acompanhe o custo por hora calculado automaticamente.
+        - generic [ref=f1e268]:
+          - generic [ref=f1e275]:
+            - heading "Instalações" [level=3] [ref=f1e276]
+            - paragraph [ref=f1e277]: Custos mensais fixos do espaço. Valores zerados são permitidos. Use “Adicionar instalação” para custos como IPTU, condomínio ou segurança.
+          - generic [ref=f1e278]:
+            - generic [ref=f1e279]:
+              - generic [ref=f1e280]: Aluguel
+              - generic [ref=f1e281]:
+                - generic [ref=f1e282]: R$
+                - spinbutton "0,00" [ref=f1e283]: "123"
+            - generic [ref=f1e284]:
+              - generic [ref=f1e285]: Energia
+              - generic [ref=f1e286]:
+                - generic [ref=f1e287]: R$
+                - spinbutton "0,00" [ref=f1e288]: "0"
+            - generic [ref=f1e289]:
+              - generic [ref=f1e290]: Água
+              - generic [ref=f1e291]:
+                - generic [ref=f1e292]: R$
+                - spinbutton "0,00" [ref=f1e293]: "0"
+            - generic [ref=f1e294]:
+              - generic [ref=f1e295]: Gás
+              - generic [ref=f1e296]:
+                - generic [ref=f1e297]: R$
+                - spinbutton "0,00" [ref=f1e298]: "0"
+          - generic [ref=f1e299]: Nenhuma instalação adicional cadastrada.
+          - generic [ref=f1e300]:
+            - button "Adicionar instalação" [ref=f1e301] [cursor=pointer]
+            - button "+ IPTU" [ref=f1e304] [cursor=pointer]
+            - button "+ Condomínio" [ref=f1e305] [cursor=pointer]
+            - button "+ Segurança" [ref=f1e306] [cursor=pointer]
+        - generic [ref=f1e307]:
+          - generic [ref=f1e315]:
+            - heading "Pessoas" [level=3] [ref=f1e316]
+            - paragraph [ref=f1e317]: Salários, pró-labore e ajudantes. Adicione quantos itens precisar.
+          - generic [ref=f1e319]:
+            - generic [ref=f1e320]:
+              - generic [ref=f1e321]: Descrição
+              - 'textbox "Ex.: Descrição do custo" [ref=f1e322]': Pró-labore (seu salário)
+            - generic [ref=f1e323]:
+              - generic [ref=f1e324]: Valor mensal
+              - generic [ref=f1e325]:
+                - generic [ref=f1e326]: R$
+                - spinbutton "0,00" [ref=f1e327]
+            - button "Remover Pró-labore (seu salário)" [ref=f1e328] [cursor=pointer]
+          - generic [ref=f1e332]:
+            - button "Adicionar item" [ref=f1e333] [cursor=pointer]
+            - button "+ Auxiliar de cozinha" [ref=f1e336] [cursor=pointer]
+            - button "+ Entregador" [ref=f1e337] [cursor=pointer]
+            - button "+ Atendente" [ref=f1e338] [cursor=pointer]
+            - button "+ Provisão de 13º e férias" [ref=f1e339] [cursor=pointer]
+        - generic [ref=f1e340]:
+          - generic [ref=f1e345]:
+            - heading "Serviços" [level=3] [ref=f1e346]
+            - paragraph [ref=f1e347]: Limpeza, internet, software e demais serviços mensais.
+          - generic [ref=f1e348]: Nenhum item cadastrado.
+          - generic [ref=f1e349]:
+            - button "Adicionar item" [ref=f1e350] [cursor=pointer]
+            - button "+ Internet" [ref=f1e353] [cursor=pointer]
+            - button "+ Celular" [ref=f1e354] [cursor=pointer]
+            - button "+ Dedetização" [ref=f1e355] [cursor=pointer]
+            - button "+ Software" [ref=f1e356] [cursor=pointer]
+        - generic [ref=f1e357]:
+          - generic [ref=f1e363]:
+            - heading "Contabilidade" [level=3] [ref=f1e364]
+            - paragraph [ref=f1e365]: Contador, guias e taxas fixas do negócio
+          - generic [ref=f1e366]: Taxas de cartão, aplicativo e impostos cobrados em cada venda não entram aqui.
+          - generic [ref=f1e367]: Nenhum item cadastrado.
+          - generic [ref=f1e368]:
+            - button "Adicionar item" [ref=f1e369] [cursor=pointer]
+            - button "+ Contador" [ref=f1e372] [cursor=pointer]
+            - button "+ Alvará" [ref=f1e373] [cursor=pointer]
+            - button "+ Guia DAS (MEI)" [ref=f1e374] [cursor=pointer]
+            - button "+ Licença sanitária" [ref=f1e375] [cursor=pointer]
+            - button "+ Taxas da prefeitura" [ref=f1e376] [cursor=pointer]
+        - generic [ref=f1e377]:
+          - generic [ref=f1e383]:
+            - heading "Marketing" [level=3] [ref=f1e384]
+            - paragraph [ref=f1e385]: Anúncios, parcerias, site e ferramentas de divulgação.
+          - generic [ref=f1e386]: Nenhum item cadastrado.
+          - generic [ref=f1e387]:
+            - button "Adicionar item" [ref=f1e388] [cursor=pointer]
+            - button "+ Tráfego pago" [ref=f1e391] [cursor=pointer]
+            - button "+ Parcerias" [ref=f1e392] [cursor=pointer]
+            - button "+ Site e domínio" [ref=f1e393] [cursor=pointer]
+            - button "+ Canva" [ref=f1e394] [cursor=pointer]
+            - button "+ WhatsApp" [ref=f1e395] [cursor=pointer]
+            - button "+ Fotos" [ref=f1e396] [cursor=pointer]
+        - generic [ref=f1e397]:
+          - generic [ref=f1e404]:
+            - heading "Consumíveis" [level=3] [ref=f1e405]
+            - paragraph [ref=f1e406]: "Itens de consumo recorrente do ateliê: descartáveis, higiene, papelaria."
+          - generic [ref=f1e407]: Nenhum item cadastrado.
+          - generic [ref=f1e408]:
+            - button "Adicionar item" [ref=f1e409] [cursor=pointer]
+            - button "+ Produtos de limpeza" [ref=f1e412] [cursor=pointer]
+            - button "+ Luvas e toucas" [ref=f1e413] [cursor=pointer]
+            - button "+ Descartáveis" [ref=f1e414] [cursor=pointer]
+        - generic [ref=f1e415]:
+          - generic [ref=f1e421]:
+            - heading "Horas Trabalhadas" [level=3] [ref=f1e422]
+            - paragraph [ref=f1e423]: Base de rateio do custo operacional.
+          - generic [ref=f1e424]:
+            - generic [ref=f1e425]:
+              - generic [ref=f1e426]: Horas trabalhadas no mês *
+              - generic "Total de horas dedicadas à produção no mês" [ref=f1e427]
+            - paragraph [ref=f1e431]: Deve ser maior que zero.
+            - 'spinbutton "Ex.: 160" [ref=f1e432]': "160"
+        - region "Resultado" [ref=f1e433]:
+          - generic [ref=f1e434]:
+            - heading "Resultado" [level=3] [ref=f1e435]
+            - paragraph [ref=f1e436]: Calculado automaticamente - não editável.
+            - paragraph [ref=f1e437]: Estes custos são distribuídos, pelas horas trabalhadas, no preço das suas receitas.
+          - generic [ref=f1e438]:
+            - generic [ref=f1e439]:
+              - term [ref=f1e440]: Custo mensal total
+              - definition [ref=f1e441]: R$ 123,00
+            - generic [ref=f1e442]:
+              - term [ref=f1e443]: Custo Hora
+              - definition [ref=f1e444]: R$ 0,77
+        - button "Salvar" [ref=f1e446] [cursor=pointer]

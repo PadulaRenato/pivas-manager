@@ -1,0 +1,94 @@
+- generic [ref=e46]:
+  - complementary [ref=e47]:
+    - generic [ref=e48]:
+      - button "P PivasManager" [ref=e49] [cursor=pointer]:
+        - generic [ref=e50]: P
+        - generic [ref=e51]: PivasManager
+      - button "Recolher menu" [ref=e52] [cursor=pointer]
+    - navigation [ref=e55]:
+      - list [ref=e56]:
+        - listitem [ref=e57]:
+          - button "Dashboard" [ref=e58] [cursor=pointer]
+      - generic [ref=e63]:
+        - generic [ref=e64]: Cadastros
+        - list [ref=e72]:
+          - listitem [ref=e73]:
+            - button "Custos Fixos Custos Fixos pendentes" [ref=e74] [cursor=pointer]:
+              - generic [ref=e75]: Custos Fixos
+              - generic "Custos Fixos pendentes" [ref=e80]
+          - listitem [ref=e81]:
+            - button "Ingredientes" [ref=e82] [cursor=pointer]
+          - listitem [ref=e94]:
+            - button "Embalagens" [ref=e95] [cursor=pointer]
+          - listitem [ref=e101]:
+            - button "Fornecedores" [ref=e102] [cursor=pointer]
+      - generic [ref=e110]:
+        - generic [ref=e111]: Financeiro
+        - list [ref=e116]:
+          - listitem [ref=e117]:
+            - button "Clientes" [ref=e118] [cursor=pointer]
+          - listitem [ref=e126]:
+            - button "Vendas" [ref=e127] [cursor=pointer]
+          - listitem [ref=e133]:
+            - button "Encomendas" [ref=e134] [cursor=pointer]
+      - generic [ref=e140]:
+        - generic [ref=e141]: Receitas
+        - list [ref=e148]:
+          - listitem [ref=e149]:
+            - button "Receitas" [ref=e150] [cursor=pointer]
+          - listitem [ref=e156]:
+            - button "Receitas Base" [ref=e157] [cursor=pointer]
+    - generic [ref=e163]:
+      - generic [ref=e164]:
+        - generic [ref=e165]: ju
+        - generic [ref=e166]:
+          - paragraph [ref=e167]: juliana_piva
+          - paragraph [ref=e168]: juliana_piva@yahoo.com.br
+      - button "Sair da conta" [ref=e169] [cursor=pointer]
+  - generic [ref=e173]:
+    - banner [ref=e174]:
+      - textbox "Pesquisar... (Ctrl+K)" [ref=e180]
+      - generic [ref=e181]:
+        - button "Novo" [ref=e183] [cursor=pointer]
+        - button "Notificações" [ref=e189] [cursor=pointer]:
+          - generic [ref=e193]: "1"
+        - button "ju" [ref=e194] [cursor=pointer]
+    - main [ref=e195]:
+      - generic [ref=e654]:
+        - generic [ref=e655]:
+          - generic [ref=e656]:
+            - heading "Encomendas" [level=1] [ref=e657]
+            - paragraph [ref=e658]: Acompanhe cada pedido da entrada até a entrega.
+          - generic [ref=e659]:
+            - searchbox [ref=e664]
+            - button "Nova encomenda" [ref=e665] [cursor=pointer]
+        - generic [ref=e667]:
+          - generic [ref=e668]:
+            - generic [ref=e669]:
+              - generic [ref=e670]:
+                - heading "Pedidos" [level=2] [ref=e671]
+                - generic [ref=e672]: "0"
+              - button "Opções de Pedidos" [ref=e673] [cursor=pointer]
+            - generic [ref=e678]: Nenhuma encomenda ainda
+            - button "Adicionar encomenda" [ref=e680] [cursor=pointer]
+          - generic [ref=e682]:
+            - generic [ref=e683]:
+              - generic [ref=e684]:
+                - heading "Em produção" [level=2] [ref=e685]
+                - generic [ref=e686]: "0"
+              - button "Opções de Em produção" [ref=e687] [cursor=pointer]
+            - generic [ref=e692]: Arraste uma encomenda para cá
+          - generic [ref=e694]:
+            - generic [ref=e695]:
+              - generic [ref=e696]:
+                - heading "Concluídos" [level=2] [ref=e697]
+                - generic [ref=e698]: "0"
+              - button "Opções de Concluídos" [ref=e699] [cursor=pointer]
+            - generic [ref=e704]: Arraste uma encomenda para cá
+          - generic [ref=e706]:
+            - generic [ref=e707]:
+              - generic [ref=e708]:
+                - heading "Entregues" [level=2] [ref=e709]
+                - generic [ref=e710]: "0"
+              - button "Opções de Entregues" [ref=e711] [cursor=pointer]
+            - generic [ref=e716]: Arraste uma encomenda para cá
